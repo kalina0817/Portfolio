@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Adaptive Learning-Based Mutation Prioritization | Kalkidan Debassu</title><link rel="stylesheet" href="portfolio.css"></head><body><a class="skip" href="#study">Skip to case study</a><header><a class="wordmark" href="index.html">Kalkidan Debassu</a><nav><a href="index.html#projects">All projects</a><a href="index.html#contact">Contact</a></nav></header><main class="case-study" id="study"><h1>Adaptive Learning-Based Mutation Prioritization</h1><article class="card project-item">
+
+<p><strong>Jan 2026 - May 2026</strong></p>
+<h2><strong>Adaptive Learning-Based Mutation Prioritization</strong></h2>
+<p><strong>Machine Learning - Software Testing - Software Engineering</strong></p>
+<p>ALMP is a machine-learning framework designed to improve the efficiency of mutation testing by intelligently prioritizing mutants according to their predicted testing value.</p>
+<p>Instead of treating every generated mutant equally, the system explores how machine learning can identify mutants that are more valuable for testing.</p>
+<p class="project-impact"><strong>Impact:</strong> Improved mutation-testing effectiveness under similar constraints by prioritizing higher-value mutants.</p>
+<h2>Problem Statement</h2>
+<p>Mutation testing can become costly when all mutants are treated equally. This work targeted better effectiveness under constrained test budgets by ranking high-value mutants first.</p>
+<h2>Method and Tradeoffs</h2>
+<p>An ML-based prioritization strategy ranked likely high-impact mutants. The approach increases yield per budget but introduces model and feature dependence.</p>
+<h2>Experimental Setup</h2>
+<ul>
+<li><strong>Task:</strong> Mutant prioritization under constrained resources</li>
+<li><strong>Baseline:</strong> Random or non-prioritized mutant selection</li>
+<li><strong>Evaluation:</strong> Mutation score, token usage, and cost efficiency</li>
+<li><strong>Implementation:</strong> Python workflow with feature-based ranking and comparative benchmarking</li>
+<li><strong>Reproducibility:</strong> Pipeline details and benchmark artifacts are in the repository</li>
+</ul>
+<h2>Baseline vs Proposed</h2>
+<div class="table-wrap">
+<table class="comparison-table">
+<thead>
+<tr>
+<th>Metric</th>
+<th>Baseline</th>
+<th>ALMP (Proposed)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mutation Score</td>
+<td>25%</td>
+<td>75%</td>
+</tr>
+<tr>
+<td>Selection Strategy</td>
+<td>Random / uniform</td>
+<td>ML-prioritized ranking</td>
+</tr>
+<tr>
+<td>Resource Yield</td>
+<td>Lower yield per budget</td>
+<td>Higher yield per budget</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2>Limitations and Next Steps</h2>
+<p>Next work includes evaluation on broader codebases and additional feature engineering for stronger cross-project generalization.</p>
+<details class="project-details">
+<summary>What I Built</summary>
+<ul>
+<li>Developed an ML-based mutant prioritization approach.</li>
+<li>Analyzed mutant characteristics influencing prioritization decisions.</li>
+<li>Built a benchmarking workflow against a baseline/random selection strategy.</li>
+<li>Evaluated mutation score, token usage, and cost efficiency.</li>
+<li>Applied data analysis and visualization to interpret results.</li>
+<li>Implemented the framework in Python.</li>
+</ul>
+</details>
+<h2>Results</h2>
+<div class="project-metrics">
+<div class="project-metric"><strong>75%</strong>Mutation score</div>
+<div class="project-metric"><strong>25%</strong>Baseline mutation score</div>
+</div>
+<p>The benchmark demonstrated the potential for adaptive ML-based prioritization to improve testing effectiveness under similar processing constraints.</p>
+<h2>Technologies</h2>
+<p><strong>Python - Machine Learning - Data Analysis - Software Testing - Visualization</strong></p>
+<h2>ALMP Results Chart</h2>
+<figure class="project-visual">
+<picture>
+<source srcset="assets/ALMP%20Results%20Charts.webp" type="image/webp"/>
+<img alt="Benchmark chart comparing ALMP and baseline mutation scores with token usage" decoding="async" fetchpriority="low" height="675" loading="lazy" src="assets/ALMP%20Results%20Charts.png" width="1200"/>
+</picture>
+<figcaption>ALMP results chart</figcaption>
+</figure>
+<div class="project-links">
+<a href="https://github.com/kalina0817/Adaptive-Learning-Based-Mutation-Prioritization--ALMP" rel="noopener noreferrer" target="_blank">Repository</a>
+<a href="assets/ALMP%20Results%20Charts.png" rel="noopener noreferrer" target="_blank">Results Chart</a>
+</div>
+</article><p><a href="index.html#projects">Back to all projects</a></p></main></body></html>

@@ -59,3 +59,13 @@ a:focus-visible {outline:3px solid #c27536;outline-offset:4px}
 #education .grid>div {background:#eef2ee;padding:1.5rem;border-radius:14px}
 footer {padding-bottom:4rem}
 @media(max-width:700px){.hero .portrait {width:min(72%,245px);justify-self:center}.hero .actions {gap:1rem}.project-preview{height:180px}}
+
+.case-study {max-width:850px;padding-block:clamp(2rem,6vw,5rem);overflow-wrap:anywhere}
+.case-study h1 {font-size:clamp(2.5rem,6vw,4.7rem);margin-bottom:.65em}
+.case-study h2 {font-size:clamp(1.45rem,3vw,2.1rem);margin-top:1.5em}
+.case-study img {display:block;max-width:100%;height:auto}
+.case-study figure {margin:2rem 0}
+.case-study figcaption {color:var(--green);margin-top:.5rem}
+.case-study table {border-collapse:collapse;width:100%;font-size:.95rem}
+.case-study td,.case-study th {text-align:left;padding:.5rem;border-bottom:1px solid var(--line)}
+.case-study article a {display:inline-block;margin:.25rem .75rem .25rem 0}
