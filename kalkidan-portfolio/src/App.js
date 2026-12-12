@@ -6,15 +6,13 @@ function App() {
       <main className="hero" aria-label="Kalkidan Debassu portfolio introduction">
         <h1>Software Engineer | AI &amp; Machine Learning | Computer Vision</h1>
         <p className="tagline">
-          Graduate Computer Science student with a strong foundation in
+          AI engineer with a strong foundation in
           software engineering, artificial intelligence, machine learning, and
           data-driven application development. Experienced in designing and
           implementing practical software and AI solutions using Python, Java,
           PyTorch, Scikit-learn, and REST APIs. Academic and project experience
           includes machine learning, computer vision, intelligent decision
-          systems, software testing, and data analysis. Currently pursuing an
-          M.S. in Computer Science while developing technically rigorous
-          projects that bridge academic research with real-world applications.
+          systems, software testing, and data analysis.
           Passionate about building reliable, intelligent, and scalable
           software systems and applying emerging technologies to solve complex
           problems.
@@ -38,7 +36,7 @@ function App() {
           <div className="about-grid">
             <div>
               <p>
-                I am a graduate student in Computer Science with a background
+                I am an AI engineer with a background
                 in software engineering and a strong interest in building
                 intelligent, reliable, and practical technology. My work sits
                 at the intersection of software development, artificial
@@ -55,9 +53,7 @@ function App() {
                 technically sound and useful in real-world environments.
               </p>
               <p>
-                I am currently pursuing my M.S. in Computer Science, where I
-                continue to strengthen my expertise through advanced
-                coursework, research, and hands-on projects. My interests
+                My interests
                 include AI/ML, computer vision, intelligent systems, data
                 engineering, and software engineering.
               </p>
