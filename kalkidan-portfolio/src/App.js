@@ -514,7 +514,7 @@ function App() {
             <article className="experience-card">
               <h3>Teaching Assistant</h3>
               <p className="experience-meta">
-                University of the District of Columbia, Computer Science Department | Washington, DC | 09/2026 - Current
+                University of the District of Columbia, Computer Science Department | Washington, DC | Sep–Dec 2026
               </p>
               <ul className="project-list">
                 <li>Supported undergraduate computer science courses by assisting students with programming assignments, coding exercises, and lab work.</li>
@@ -572,7 +572,7 @@ function App() {
               <p className="experience-meta">
                 University of the District of Columbia | Washington, DC
               </p>
-              <p><strong>Expected 12/2026</strong></p>
+              <p><strong>Dec 2026</strong></p>
               <p><strong>GPA:</strong> 4.00 / 4.00</p>
               <ul className="project-list">
                 <li>National Society of Leadership and Success (NSLS) Member.</li>
