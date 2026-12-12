@@ -64,3 +64,28 @@ footer {border-top:3px solid #25395c;padding:2.2rem 0 4rem}footer .actions {marg
   header,nav {gap:.75rem}nav a {font-size:.91rem}.row {gap:.45rem}
   .project-preview {height:210px}
 }
+
+/* Editorial preview */
+:root {--paper:#121915;--ink:#f4f3e8;--accent:#cbeb82;--line:#444e42;--muted:#c0c6ba}
+body{font-family:"Segoe UI",Arial,sans-serif}
+header,main,footer{width:min(1240px,90%)}
+header{padding-block:1.5rem}.wordmark{font-family:"Segoe UI",sans-serif;font-size:1rem;font-weight:650;letter-spacing:-.025em}
+.hero{border-radius:0;background:none;margin:0;padding:clamp(2.4rem,5vw,4.4rem) 0;grid-template-columns:1.35fr .65fr;border-bottom:1px solid var(--line)}
+.hero:before{display:none}.hero h1{font:normal clamp(4.3rem,8.4vw,8.8rem)/.88 Georgia,serif;letter-spacing:-.075em;margin:.22em 0 .3em}.hero h1 span{color:var(--accent)}
+.hero .role,.category,time{color:var(--accent);font:600 .8rem/1.6 Consolas,monospace;letter-spacing:.045em}
+.hero .intro{color:var(--muted);max-width:53ch;font-size:1.12rem}
+.portrait{max-width:325px;transform:none;box-shadow:12px 12px 0 #84966d;border:0;filter:grayscale(1);border-radius:48% 48% 0 0}
+.hero .button,#projects .project-links a:first-child{background:var(--accent);color:#182210;border-radius:2px}
+#projects{padding-block:2.8rem 4rem}section>h2:after{display:none}
+#projects h2,#education h2,#experience h2,footer h2{font-size:clamp(2.6rem,5vw,4.6rem)}
+#projects .grid{gap:2.4rem 1.6rem}
+#projects article{background:none;border:0;border-radius:0;padding:0;align-items:flex-start}
+.project-preview{width:100%;margin:0;height:clamp(200px,23vw,320px);background:#e8e9de;border:0}
+#projects article h3{font-size:clamp(1.9rem,3vw,3rem);margin:.1em 0 .35em}
+#projects .category{margin-top:1.2rem}
+#projects details{margin:.25rem 0 1rem;color:var(--muted)}
+summary{cursor:pointer;color:var(--ink);font-weight:600}
+#education .grid>div,.case-study details,.case-study .project-impact,.project-metric{background:#232e25}
+.case-study table{background:#202922}.case-study th{background:#394736}
+footer{border-color:var(--accent)}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero .portrait{width:145px;justify-self:start}.hero h1{font-size:clamp(4rem,15vw,6rem)}}
