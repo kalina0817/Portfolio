@@ -64,3 +64,35 @@ footer {border-top:3px solid #25395c;padding:2.2rem 0 4rem}footer .actions {marg
   header,nav {gap:.75rem}nav a {font-size:.91rem}.row {gap:.45rem}
   .project-preview {height:210px}
 }
+
+/* Adapted Start Bootstrap Freelancer masthead and portfolio grid. */
+.freelancer {--ink:#201e27;--muted:#595761;--accent:#66395a;--paper:#fbfaf7;background:var(--paper);color:var(--ink);font-family:"Segoe UI",Arial,sans-serif}
+.freelancer header {padding:1.15rem 0}
+.freelancer .wordmark {font:600 1.45rem Georgia,serif}
+.freelancer main {width:100%;max-width:none}
+.freelancer .masthead {position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;flex-direction:column;margin:0;padding:clamp(2.5rem,5vw,5rem) 5%;background:#f3eee9}
+.freelancer .masthead:before,.freelancer .masthead:after {content:"";position:absolute;z-index:-1;width:52vw;height:52vw;border:1px solid #d6c9cc;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 23px,#d3c7ca66 24px,transparent 25px 42px);top:-24vw;left:-35vw}
+.freelancer .masthead:after {left:auto;right:-39vw;top:auto;bottom:-33vw}
+.freelancer .masthead-avatar {width:clamp(90px,9vw,132px);height:clamp(90px,9vw,132px);object-fit:cover;object-position:center 34%;border-radius:50%;outline:1px solid #bcaeb2;outline-offset:5px;margin-bottom:1.4rem}
+.freelancer .masthead .role {color:#6c3959;letter-spacing:.16em;margin:0 0 .4rem}
+.freelancer .masthead-heading {font:500 clamp(3.1rem,7.6vw,7.5rem)/1 Georgia,serif;letter-spacing:-.065em;color:#302331;margin:0}
+.freelancer .intro {max-width:68ch;color:#514752;line-height:1.6;margin:1.2rem auto .4rem}
+.freelancer .location {color:#695e68;margin:.3rem 0 1rem}
+.freelancer .actions {justify-content:center}
+.freelancer .button,.freelancer #projects .project-links a:first-child {color:white;background:#54354e;border-radius:100px;padding:.65rem 1.12rem;text-decoration:none}
+.freelancer main>section:not(.masthead) {width:min(1240px,92%);margin:auto}
+.freelancer h2,.freelancer h3 {font-family:Georgia,serif}
+.freelancer #projects article.portfolio-item {display:flex;cursor:auto;height:100%;max-width:none;border-radius:12px;padding:0 1.25rem 1.4rem;border-color:#ded9dc}
+.freelancer .project-preview {width:calc(100% + 2.5rem);height:190px;margin:0 -1.25rem;background:#eeedf0;object-fit:contain}
+.freelancer #projects .col-12:first-child .project-preview {object-fit:cover}
+.freelancer #projects .category {font-size:.72rem;line-height:1.5;margin:1.2rem 0 .6rem}
+.freelancer #projects h3 {font-size:1.65rem}
+.freelancer #projects details {padding:.5rem 0 1rem;color:var(--muted)}
+.freelancer summary {font-size:.92rem;font-weight:600;color:var(--accent);cursor:pointer}
+.freelancer #projects details p {margin:.7rem 0}
+.freelancer .project-links {gap:.9rem;font-size:.88rem}
+.freelancer .experience-row {display:grid;grid-template-columns:1fr 3fr;gap:2rem;padding:1.5rem 0;border-bottom:1px solid var(--line)}
+.freelancer #education .grid>div {background:#efe9ed}
+.freelancer footer {width:100%;text-align:center;background:#302331;color:white;padding:3rem 5%;border:0}
+.freelancer footer a {color:#f0dce9}.freelancer footer .actions {margin-top:1rem}
+@media(max-width:700px){.freelancer .experience-row{grid-template-columns:1fr;gap:.4rem}.freelancer .masthead .actions{gap:.8rem}.freelancer .masthead-heading{font-size:clamp(2.8rem,10vw,4rem)}}
