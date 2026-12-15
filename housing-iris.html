@@ -1,73 +1,24 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Housing &amp; Iris ML Analysis | Kalkidan Debassu</title><link rel="stylesheet" href="portfolio.css"></head><body><a class="skip" href="#study">Skip to case study</a><header><a class="wordmark" href="index.html">Kalkidan Debassu</a><nav><a href="index.html#projects">All projects</a><a href="index.html#contact">Contact</a></nav></header><main class="case-study" id="study"><h1>Housing &amp; Iris ML Analysis</h1><article class="card project-item">
-
-<p><strong>Aug 2025 - Dec 2025</strong></p>
-<h2><strong>Housing Price Prediction &amp; Iris Classification</strong></h2>
-<p><strong>Machine Learning - Data Science - Predictive Modeling</strong></p>
-<p>A comparative machine-learning analysis applying supervised and unsupervised learning techniques to housing and Iris datasets.</p>
-<p class="project-impact"><strong>Impact:</strong> Built a full end-to-end ML workflow showing benchmark-level and real-world dataset behavior side by side.</p>
-<h2>Method and Tradeoffs</h2>
-<p>Used interpretable baseline models and unsupervised methods to balance explainability with predictive performance on both benchmark and real-world data.</p>
-<h2>Experimental Setup</h2>
-<ul>
-<li><strong>Datasets:</strong> U.S. housing dataset and Iris benchmark dataset</li>
-<li><strong>Methods:</strong> Linear Regression, KNN, PCA, K-Means</li>
-<li><strong>Evaluation:</strong> R2, MSE, accuracy, confusion matrix, silhouette score</li>
-<li><strong>Pipeline:</strong> Data cleaning, outlier handling, train/test split, model evaluation, and visualization</li>
-<li><strong>Reproducibility:</strong> Notebook workflow and implementation details are available in the repository</li>
-</ul>
-<h2>Baseline vs Proposed</h2>
-<div class="table-wrap">
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Metric</th>
-<th>Reference / Baseline</th>
-<th>Project Result</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Iris Classification Accuracy</td>
-<td>Standard benchmark expectation</td>
-<td>100% (test split)</td>
-</tr>
-<tr>
-<td>Housing Regression (R2)</td>
-<td>Linear baseline benchmark</td>
-<td>0.548</td>
-</tr>
-<tr>
-<td>Housing KNN Classification</td>
-<td>Quartile classification baseline</td>
-<td>67.06% accuracy</td>
-</tr>
-</tbody>
-</table>
-</div>
-<details class="project-details">
-<summary>What I Built</summary>
-<ul>
-<li>Developed Linear Regression for housing-price prediction.</li>
-<li>Developed KNN for Iris classification.</li>
-<li>Applied PCA for dimensionality reduction.</li>
-<li>Applied K-Means clustering.</li>
-<li>Performed missing-value handling.</li>
-<li>Detected outliers using the IQR method.</li>
-<li>Applied feature scaling.</li>
-<li>Performed train/test splitting.</li>
-<li>Evaluated models using R², MSE, accuracy, confusion matrices, and silhouette scores.</li>
-<li>Created visualizations to communicate patterns and model performance.</li>
-</ul>
-</details>
-<h2>Technologies</h2>
-<p><strong>Python - Scikit-learn - Pandas - NumPy - Matplotlib - Jupyter Notebook</strong></p>
-<h2>ML Analysis Visualizations</h2>
-<figure class="project-visual">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Housing and Iris Machine Learning Analysis | Kalkidan Debassu</title>
+<meta name="description" content="I compared how models handle continuous prices, price categories, and flower species. The experiments show why each prediction task needs its own evaluation metric.">
+<link rel="canonical" href="https://kalina0817.github.io/Portfolio/housing-iris.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Housing and Iris Machine Learning Analysis | Kalkidan Debassu">
+<meta property="og:description" content="I compared how models handle continuous prices, price categories, and flower species. The experiments show why each prediction task needs its own evaluation metric."><meta property="og:url" content="https://kalina0817.github.io/Portfolio/housing-iris.html">
+<meta property="og:image" content="https://kalina0817.github.io/Portfolio/assets/kalkidan-portrait.jpg">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="portfolio.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="wordmark" href="index.html">Kalkidan Debassu</a>
+<nav aria-label="Portfolio sections"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#education">Education</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav></header>
+<main id="main" class="case-study">
+<p class="category">Predictive analytics · Aug–Dec 2025</p><h1>Housing and Iris Machine Learning Analysis</h1>
+<p class="intro">I compared how models handle continuous prices, price categories, and flower species. The experiments show why each prediction task needs its own evaluation metric.</p><h2>Preparing the data</h2><p>I explored missing values and outliers, scaled features, and separated training and evaluation data. I used principal component analysis and k-means clustering to visualize patterns alongside the supervised experiments.</p><h2>What the evaluation showed</h2><p>Linear regression explained 54.77% of the variation in housing prices on the saved evaluation split (R² = 0.5477). A five-neighbor classifier predicted housing price quartiles with 66.51% accuracy.</p><p>For Iris, the five-neighbor classifier correctly identified all flowers in the held-out split. The notebook’s best cross-validation accuracy was 96.67%, illustrating how the estimate changes across splits. Confusion matrices show which classes the models confused.</p><figure class="project-visual">
 <img alt="Visualization summary of housing prediction and Iris classification model outputs" decoding="async" fetchpriority="low" height="675" loading="lazy" src="assets/housing-model.svg" width="1200"/>
 <figcaption>ML analysis visualizations</figcaption>
 </figure>
-<div class="project-links">
-<a href="https://github.com/kalina0817/housing-iris-ml-analysis" rel="noopener noreferrer" target="_blank">Repository</a>
-<a href="assets/housing-model.svg" rel="noopener noreferrer" target="_blank">Visualization Artifact</a>
-</div>
-</article><p><a href="index.html#projects">Back to all projects</a></p></main></body></html>
+<h2>Technologies</h2><p>Python, scikit-learn, pandas, NumPy, Matplotlib, Machine Learning</p>
+<div class="project-links"><a href="https://github.com/kalina0817/housing-iris-ml-analysis">GitHub ↗</a><a href="index.html#projects">Back to all projects</a></div></main>
+<footer id="contact"><h2>Contact</h2><a href="mailto:kalkidandebassu@gmail.com">kalkidandebassu@gmail.com</a>
+<div class="actions"><a href="https://github.com/kalina0817">GitHub ↗</a><a href="https://www.linkedin.com/in/kalkidandebassu/">LinkedIn ↗</a><a href="https://kalina0817.github.io/Portfolio/">Portfolio ↗</a></div></footer></body></html>

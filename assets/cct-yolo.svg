@@ -16,9 +16,9 @@
   <circle cx="605" cy="164" r="34" fill="#79d1c7" opacity="0.85"/>
   <path d="M586 356 C624 310, 678 312, 714 274" fill="none" stroke="#f2be8f" stroke-width="8" stroke-linecap="round"/>
   <rect x="590" y="98" width="132" height="132" rx="18" fill="#fff7ef" opacity="0.14"/>
-  <text x="604" y="146" fill="#fff7ef" font-family="Arial, sans-serif" font-size="24" font-weight="700">91%</text>
-  <text x="604" y="176" fill="#fff7ef" font-family="Arial, sans-serif" font-size="15">Detection</text>
-  <text x="604" y="196" fill="#fff7ef" font-family="Arial, sans-serif" font-size="15">accuracy</text>
+  <text x="604" y="146" fill="#fff7ef" font-family="Arial, sans-serif" font-size="24" font-weight="700">21.88%</text>
+  <text x="604" y="176" fill="#fff7ef" font-family="Arial, sans-serif" font-size="15">mAP</text>
+  <text x="604" y="196" fill="#fff7ef" font-family="Arial, sans-serif" font-size="15">IoU 0.5</text>
   <text x="92" y="418" fill="#fff7ef" font-family="Arial, sans-serif" font-size="30" font-weight="700">CCT-YOLO</text>
   <text x="92" y="448" fill="#d3ebe5" font-family="Arial, sans-serif" font-size="18">Transformer-enhanced object detection</text>
 </svg>

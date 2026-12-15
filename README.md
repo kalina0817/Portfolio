@@ -5,7 +5,7 @@ This repository contains a personal portfolio with one primary implementation an
 ## Primary Implementation (Maintained)
 
 - Static site: index.html
-- Supporting files: style.css, script.js, assets/
+- Supporting files: portfolio.css, assets/
 
 ## Archived Implementation (Reference)
 
@@ -16,8 +16,8 @@ This repository contains a personal portfolio with one primary implementation an
 
 1. Open index.html in a browser for quick preview.
 2. Edit content in index.html.
-3. Edit styles in style.css.
-4. Edit client behavior in script.js.
+3. Edit styles in portfolio.css.
+4. Check all six case studies and the PDF download.
 
 ## Deployment
 
@@ -28,6 +28,6 @@ This repository contains a personal portfolio with one primary implementation an
 
 ## Canonical Profile Links
 
-- Email: kalinamulugeta0817@gmail.com
+- Email: kalkidandebassu@gmail.com
 - GitHub: https://github.com/kalina0817
-- LinkedIn: https://www.linkedin.com/in/kalkidan-debassu-901671252/
+- LinkedIn: https://www.linkedin.com/in/kalkidandebassu/

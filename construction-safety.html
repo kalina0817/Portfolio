@@ -1,18 +1,30 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Construction Safety AI | Kalkidan Debassu</title><link rel="stylesheet" href="portfolio.css"></head><body><a class="skip" href="#study">Skip to case study</a><header><a class="wordmark" href="index.html">Kalkidan Debassu</a><nav><a href="index.html#projects">All projects</a><a href="index.html#contact">Contact</a></nav></header><main class="case-study" id="study"><h1>Construction Safety AI</h1><article class="card featured project-item">
-
-<p><strong>Master's capstone · Computer vision for construction-site safety · Aug–Dec 2026</strong></p>
-<p>Construction Safety AI screens jobsite photos for protective equipment, tools, and vehicles. A reviewer can inspect which detections led the system to flag a worker for a closer look.</p>
-<p class="project-impact"><strong>Impact:</strong> Reviewers can check possible PPE gaps and worker proximity to machinery against the original photo before confirming a finding.</p>
-<details class="project-details">
-<summary>Technical details</summary>
-<p>The pipeline combines predictions from separate object detectors and associates protective equipment with individual workers. The demo lets visitors compare saved screening reports for 12 jobsite photos.</p>
-</details>
-<p><strong>Python - Streamlit - YOLO - Computer Vision</strong></p>
-<figure class="project-visual">
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ConstructionSafetyAI | Kalkidan Debassu</title>
+<meta name="description" content="I built a computer vision system that links workers to protective equipment and flags potential hazards for human review. Reviewers can trace each alert to the objects and relationships in the photo.">
+<link rel="canonical" href="https://kalina0817.github.io/Portfolio/construction-safety.html">
+<meta property="og:type" content="website"><meta property="og:title" content="ConstructionSafetyAI | Kalkidan Debassu">
+<meta property="og:description" content="I built a computer vision system that links workers to protective equipment and flags potential hazards for human review. Reviewers can trace each alert to the objects and relationships in the photo."><meta property="og:url" content="https://kalina0817.github.io/Portfolio/construction-safety.html">
+<meta property="og:image" content="https://kalina0817.github.io/Portfolio/assets/kalkidan-portrait.jpg">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="portfolio.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="wordmark" href="index.html">Kalkidan Debassu</a>
+<nav aria-label="Portfolio sections"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#education">Education</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav></header>
+<main id="main" class="case-study">
+<p class="category">Master’s capstone · Aug–Dec 2026</p><h1>ConstructionSafetyAI</h1><p><strong>Context-Aware Vision Reasoning for Proactive Construction Safety</strong></p>
+<p class="intro">I built a computer vision system that links workers to protective equipment and flags potential hazards for human review. Reviewers can trace each alert to the objects and relationships in the photo.</p><h2>From detections to potential hazards</h2><p>A hard hat in the frame may belong to a different worker. I combined YOLO11n and RT-DETR-L detector options for PPE, Vehicles Strict19, and Toolset-35. The pipeline merges overlapping predictions across detectors, removes duplicates, and associates equipment with each person.</p>
+<p>The scene graph represents workers, equipment, tools, vehicles, and their relationships. The application can also request a visual assessment from MiniCPM-V or Qwen3-VL. Contextual rules flag possible missing PPE and potential worker–machinery interactions. Reviewers can confirm, reject, or mark a finding uncertain. Pixel proximity alone cannot establish physical distance or a safety violation.</p>
+<h2>Application workflow</h2><p>Run <code>streamlit run app.py</code> from the repository root for the dashboard, photo checks, saved reports, and model comparisons. For the research workspace, run the same command inside <code>capstone/</code>. Its three views cover the project overview, image screening, and scenario evaluation.</p>
+<h2>YOLO11n detector results</h2>
+<div class="metrics"><table><thead><tr><th scope="col">Test set</th><th scope="col">Precision</th><th scope="col">Recall</th><th scope="col">mAP@50</th><th scope="col">mAP@50–95</th></tr></thead><tbody><tr><th scope="row">PPE</th><td>0.6543</td><td>0.6765</td><td>0.6807</td><td>0.5073</td></tr><tr><th scope="row">Toolset-35</th><td>0.5645</td><td>0.4496</td><td>0.4482</td><td>0.3137</td></tr></tbody></table></div>
+<p>The saved corrected vehicle test run recorded 0.7554 mAP@50–95. Its metadata does not identify the split as Strict19, so the Strict19 score remains unconfirmed. These metrics describe detector performance. Evaluating hazard alerts requires separate, human-labeled scenarios.</p>
+<h2>Next steps</h2><p>I plan to improve object detection and contextual reasoning, extend screening to live video, and validate alerts with reviewers on active construction sites.</p><figure class="project-visual">
 <img alt="Detection boxes around an excavator and workers in a construction-site photo" decoding="async" loading="lazy" src="assets/construction-safety-example.jpg"/>
 <figcaption>Worker and machinery detections from the jobsite photo review demo</figcaption>
 </figure>
-<div class="project-links">
-<a href="https://github.com/kalina0817/ConstructionSafetyAI" rel="noopener noreferrer" target="_blank">Repository</a>
-</div>
-</article><p><a href="index.html#projects">Back to all projects</a></p></main></body></html>
+<h2>Technologies</h2><p>Python, PyTorch, Ultralytics, YOLO11, RT-DETR, OpenCV, NetworkX, Streamlit</p>
+<div class="project-links"><a href="https://github.com/kalina0817/ConstructionSafetyAI">GitHub ↗</a><a href="index.html#projects">Back to all projects</a></div></main>
+<footer id="contact"><h2>Contact</h2><a href="mailto:kalkidandebassu@gmail.com">kalkidandebassu@gmail.com</a>
+<div class="actions"><a href="https://github.com/kalina0817">GitHub ↗</a><a href="https://www.linkedin.com/in/kalkidandebassu/">LinkedIn ↗</a><a href="https://kalina0817.github.io/Portfolio/">Portfolio ↗</a></div></footer></body></html>

@@ -1,95 +1,22 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CCT-YOLO | Kalkidan Debassu</title><link rel="stylesheet" href="portfolio.css"></head><body><a class="skip" href="#study">Skip to case study</a><header><a class="wordmark" href="index.html">Kalkidan Debassu</a><nav><a href="index.html#projects">All projects</a><a href="index.html#contact">Contact</a></nav></header><main class="case-study" id="study"><h1>CCT-YOLO</h1><article class="card project-item">
-
-<p><strong>Aug 2025 - Dec 2025</strong></p>
-<h2><strong>Transformer-Enhanced Real-Time Object Detection</strong></h2>
-<p><strong>Deep Learning - Computer Vision - Transformers - YOLO</strong></p>
-<p>CCT-YOLO is a lightweight object detection system that explores the use of a <strong>Compact Convolutional Transformer (CCT)</strong> as an alternative backbone for YOLO-based object detection.</p>
-<p>The project was designed to investigate whether transformer-based representations could be integrated into an object detection architecture while substantially reducing model complexity.</p>
-<p class="project-impact"><strong>Impact:</strong> Delivered a compact detection architecture with major parameter savings while preserving practical object-detection capability.</p>
-<h2>Problem Statement</h2>
-<p>Real-time detectors can be accurate but computationally expensive. This project evaluated whether a transformer-informed backbone could significantly reduce model size while keeping practical detection performance.</p>
-<h2>Method and Tradeoffs</h2>
-<p>A custom CCT backbone replaced a conventional YOLO backbone. The method prioritizes compactness and deployment efficiency, with tradeoffs in absolute detection performance versus heavier baseline models.</p>
-<h2>Experimental Setup</h2>
-<ul>
-<li><strong>Dataset:</strong> Pascal VOC 2012</li>
-<li><strong>Task:</strong> Multi-class object detection (20 classes)</li>
-<li><strong>Training:</strong> 25 epochs</li>
-<li><strong>Framework:</strong> Python and PyTorch training/evaluation pipeline</li>
-<li><strong>Reproducibility:</strong> End-to-end implementation details are available in the repository</li>
-</ul>
-<h2>Baseline vs Proposed</h2>
-<div class="table-wrap">
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Metric</th>
-<th>Reference Baseline</th>
-<th>CCT-YOLO (Proposed)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Parameter Footprint</td>
-<td>100% (reference)</td>
-<td>2.2% of baseline</td>
-</tr>
-<tr>
-<td>Model Size</td>
-<td>Larger baseline footprint</td>
-<td>5.22 MB</td>
-</tr>
-<tr>
-<td>mAP@0.5</td>
-<td>Reference detector benchmark</td>
-<td>21.88%</td>
-</tr>
-</tbody>
-</table>
-</div>
-<h2>Limitations and Next Steps</h2>
-<p>Future iterations can improve mAP with longer schedules, augmentation refinement, and architecture tuning while preserving compactness goals.</p>
-<details class="project-details">
-<summary>What I Built</summary>
-<ul>
-<li>Designed a custom CCT backbone using convolutional tokenization and transformer encoder layers.</li>
-<li>Integrated the CCT backbone with a YOLO detection head.</li>
-<li>Built the complete machine-learning pipeline from dataset processing through inference.</li>
-<li>Trained and evaluated the model using the <strong>Pascal VOC 2012</strong> dataset.</li>
-<li>Implemented loss calculation, evaluation, inference, and detection visualization.</li>
-<li>Analyzed model size, parameter count, detection performance, and per-class results.</li>
-</ul>
-</details>
-<h2>Results</h2>
-<div class="project-metrics">
-<div class="project-metric"><strong>97.8%</strong>Parameter reduction</div>
-<div class="project-metric"><strong>5.22 MB</strong>Final model size</div>
-<div class="project-metric"><strong>1.37M</strong>Model parameters</div>
-<div class="project-metric"><strong>21.88%</strong>mAP@0.5</div>
-<div class="project-metric"><strong>25 epochs</strong>Training</div>
-</div>
-<h2>Technologies</h2>
-<p><strong>Python - PyTorch - YOLO - Transformers - CCT - Computer Vision</strong></p>
-<h2>Architecture Diagram</h2>
-<figure class="project-visual">
-<img alt="Architecture diagram showing the CCT transformer backbone connected to the YOLO detection head" decoding="async" height="675" src="assets/cct-yolo.svg" width="1200"/>
-<figcaption>CCT-YOLO architecture diagram</figcaption>
-</figure>
-<h2>Detection-Result Screenshots</h2>
-<div class="visual-grid">
-<figure class="project-visual">
-<img alt="Detection output example with bounding boxes predicted by the CCT-YOLO model" decoding="async" fetchpriority="low" height="675" loading="lazy" src="assets/Detection_1.jpg.jpg" width="1200"/>
-<figcaption>Detection result screenshot 1</figcaption>
-</figure>
-<figure class="project-visual">
-<img alt="Second detection output sample used to evaluate CCT-YOLO localization performance" decoding="async" fetchpriority="low" height="675" loading="lazy" src="assets/Detection_2.jpg" width="1200"/>
-<figcaption>Detection result screenshot 2</figcaption>
-</figure>
-</div>
-<div class="project-links">
-<a href="https://github.com/kalina0817/CCT-YOLO-Real-Time-Object-Detection" rel="noopener noreferrer" target="_blank">Repository</a>
-<a href="assets/cct-yolo.svg" rel="noopener noreferrer" target="_blank">Architecture Diagram</a>
-<a href="assets/Detection_1.jpg.jpg" rel="noopener noreferrer" target="_blank">Detection Artifact</a>
-<a href="assets/cct-yolo-case-study.html" rel="noopener noreferrer" target="_blank">Case Study Brief</a>
-</div>
-</article><p><a href="index.html#projects">Back to all projects</a></p></main></body></html>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CCT-YOLO: Transformer-Enhanced Object Detection | Kalkidan Debassu</title>
+<meta name="description" content="I paired a compact transformer with a YOLO detection head to explore how much model size I could save while retaining detection accuracy on Pascal VOC 2012.">
+<link rel="canonical" href="https://kalina0817.github.io/Portfolio/cct-yolo.html">
+<meta property="og:type" content="website"><meta property="og:title" content="CCT-YOLO: Transformer-Enhanced Object Detection | Kalkidan Debassu">
+<meta property="og:description" content="I paired a compact transformer with a YOLO detection head to explore how much model size I could save while retaining detection accuracy on Pascal VOC 2012."><meta property="og:url" content="https://kalina0817.github.io/Portfolio/cct-yolo.html">
+<meta property="og:image" content="https://kalina0817.github.io/Portfolio/assets/kalkidan-portrait.jpg">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="portfolio.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="wordmark" href="index.html">Kalkidan Debassu</a>
+<nav aria-label="Portfolio sections"><a href="index.html#about">About</a><a href="index.html#projects">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#education">Education</a><a href="index.html#skills">Skills</a><a href="index.html#contact">Contact</a></nav></header>
+<main id="main" class="case-study">
+<p class="category">Computer vision · Aug–Dec 2025</p><h1>CCT-YOLO: Transformer-Enhanced Object Detection</h1>
+<p class="intro">I paired a compact transformer with a YOLO detection head to explore how much model size I could save while retaining detection accuracy on Pascal VOC 2012.</p><h2>Designing a smaller detector</h2><p>I used convolutional layers to turn image regions into tokens. A Compact Convolutional Transformer processes those tokens and passes its features to a YOLO detection head. I built the PyTorch pipeline for dataset preparation, training, inference, and evaluation across 20 Pascal VOC 2012 classes.</p>
+<h2>What the model saved</h2><p>The backbone has 1,029,376 parameters and the detection head adds 338,507. That gives 1,367,883 parameters in a 5.22 MB model, about 97.8% fewer parameters than the report’s 61.5 million reference. This comparison measures model size. Measuring a speedup would require timing both models under matching conditions.</p><p>The saved evaluation recorded 21.88% mAP at an intersection-over-union threshold of 0.5. The examples below show where predicted boxes landed.</p><figure><img alt="CCT-YOLO sample detection 1" src="assets/Detection_1.jpg.jpg"></figure><figure><img alt="CCT-YOLO sample detection 2" src="assets/Detection_2.jpg"></figure>
+<h2>Technologies</h2><p>Python, PyTorch, YOLO, Transformers, Deep Learning, Computer Vision</p>
+<div class="project-links"><a href="https://github.com/kalina0817/CCT-YOLO-Real-Time-Object-Detection">GitHub ↗</a><a href="index.html#projects">Back to all projects</a></div></main>
+<footer id="contact"><h2>Contact</h2><a href="mailto:kalkidandebassu@gmail.com">kalkidandebassu@gmail.com</a>
+<div class="actions"><a href="https://github.com/kalina0817">GitHub ↗</a><a href="https://www.linkedin.com/in/kalkidandebassu/">LinkedIn ↗</a><a href="https://kalina0817.github.io/Portfolio/">Portfolio ↗</a></div></footer></body></html>

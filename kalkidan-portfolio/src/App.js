@@ -26,9 +26,9 @@ function App() {
 
         <div className="identity-row" aria-label="Professional profile links">
           <span>Washington, DC</span>
-          <a href="mailto:kalinamulugeta0817@gmail.com">kalinamulugeta0817@gmail.com</a>
+          <a href="mailto:kalkidandebassu@gmail.com">kalkidandebassu@gmail.com</a>
           <a href="https://github.com/kalina0817" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/kalkidan-debassu-901671252/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/kalkidandebassu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
 
         <section className="about-me" aria-label="About Me">
@@ -195,7 +195,7 @@ function App() {
             I transformed housing prices into four quartile-based categories
             and applied <strong>K-Nearest Neighbors (KNN)</strong> with
             <strong>k = 5</strong>. The classifier achieved
-            <strong>67.06% accuracy</strong>. Performance was strongest in
+            <strong>66.51% accuracy</strong>. Performance was strongest in
             extreme price categories, with more confusion in neighboring
             middle-price groups.
           </p>
@@ -242,7 +242,7 @@ function App() {
           <p><strong>Results</strong></p>
           <ul className="project-list">
             <li>Housing Price Prediction (Linear Regression): <strong>R2 = 0.548</strong></li>
-            <li>Housing Price Classification (KNN, k=5): <strong>67.06% accuracy</strong></li>
+            <li>Housing Price Classification (KNN, k=5): <strong>66.51% accuracy</strong></li>
             <li>Housing Clustering (K-Means, k=4): <strong>Silhouette = 0.388</strong></li>
             <li>Housing PCA (3 components): <strong>~70% variance</strong></li>
             <li>Iris Classification (KNN, k=5): <strong>100% test accuracy</strong></li>
@@ -370,7 +370,7 @@ function App() {
           <ul className="project-list">
             <li>Developed an ML-based framework for <strong>intelligent mutation prioritization</strong>.</li>
             <li>Ranked mutants according to their predicted testing value rather than processing them randomly.</li>
-            <li>Achieved a <strong>75% mutation score compared with 25% for the baseline strategy</strong> in the benchmark scenario.</li>
+            <li>Simulated mutation scores were 33% for Top-K and 23% for random selection.</li>
             <li>Analyzed mutant characteristics and <strong>feature importance</strong> to improve interpretability of prioritization decisions.</li>
             <li>Evaluated <strong>mutation effectiveness, token usage, and cost efficiency</strong> against a baseline workflow.</li>
             <li>Integrated software metrics and machine learning to optimize automated testing workflows.</li>

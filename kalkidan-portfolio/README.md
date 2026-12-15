@@ -28,6 +28,8 @@ This archived app is retained for reference only and is not the primary maintain
 ## Contact and Profiles
 
 This project uses the same canonical contact/profile values as the root site:
-- Email: kalinamulugeta0817@gmail.com
+- Email: kalkidandebassu@gmail.com
 - GitHub: https://github.com/kalina0817
-- LinkedIn: https://www.linkedin.com/in/kalkidan-debassu-901671252/
+- LinkedIn: https://www.linkedin.com/in/kalkidandebassu/
+
+Portfolio: https://kalina0817.github.io/Portfolio/
